@@ -20,7 +20,7 @@ mpl.rcParams['figure.dpi'] = 150
 DATASET = 'breast_cancer'   #breast_cancer or materials
 
 MATERIALS_CSV = 'materials.csv'   # columns: lattice_const, bandgap, label (0=Metal,1=Non-Metal)
-N_SAMPLES = 100                # keep small — quantum kernel is O(N²)
+N_SAMPLES = 100                # keep small quantum kernel is O(N^2)
 N_QUBITS = 5                 # feature space dimension after PCA
 REP=5
 RANDOM_STATE= 42
