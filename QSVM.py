@@ -217,7 +217,7 @@ axes[2].axhline(y=max(accs), color='red', linestyle='--', linewidth=0.8, alpha=0
 plt.suptitle(f'QSVM Pipeline — {DATASET.replace("_", " ").title()} Dataset',
              fontsize=12, fontweight='bold', y=1.02)
 plt.tight_layout()
-plt.savefig('qsvm_results.png', dpi=150, bbox_inches='tight')
+plt.savefig('QSVM_results.png', dpi=150, bbox_inches='tight')
 plt.show()
 print("\n[Saved] qsvm_results.png")
 
